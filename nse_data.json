@@ -1,0 +1,46 @@
+{
+  "updated_at": "2026-11-24 20:11:14 IST",
+  "fetch_status": "ok (page_dom)",
+  "source_url": "https://www.nseindia.in/option-chain",
+  "expiry_scope": "weekly",
+  "weekly_expiry": null,
+  "monthly_expiry": null,
+  "nse_adv": null,
+  "nse_dec": null,
+  "nifty_adv": null,
+  "nifty_dec": null,
+  "sec_bank": "",
+  "sec_oil": "",
+  "sec_it": "",
+  "opt_vol": "",
+  "opt_oi": "",
+  "atm_both_flag": "no",
+  "atm_chart": "",
+  "high": null,
+  "low": null,
+  "ltp": null,
+  "oc_diagnostics": {
+    "weekly": {
+      "expiry": null,
+      "opt_vol": "",
+      "opt_oi": "",
+      "atm_both_flag": "no",
+      "atm_strike": null,
+      "avg_call_pct": 0.0,
+      "avg_put_pct": 0.0,
+      "call_oi_chg": 0.0,
+      "put_oi_chg": 0.0
+    },
+    "monthly": {
+      "expiry": null,
+      "opt_vol": "",
+      "opt_oi": "",
+      "atm_both_flag": "no",
+      "atm_strike": null,
+      "avg_call_pct": 0.0,
+      "avg_put_pct": 0.0,
+      "call_oi_chg": 0.0,
+      "put_oi_chg": 0.0
+    }
+  }
+}
