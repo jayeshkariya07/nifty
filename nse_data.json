@@ -1,6 +1,6 @@
 {
   "updated_at": "2027-01-01 17:21:27 IST",
-  "fetch_status": "ok (page_dom)",
+  "fetch_status": "fallback_cached (Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.nseindia.in/option-chain\", waiting until \"domcontentloaded\"\n)",
   "source_url": "https://www.nseindia.in/option-chain",
   "expiry_scope": "weekly",
   "weekly_expiry": null,
